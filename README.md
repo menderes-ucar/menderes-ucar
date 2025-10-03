@@ -2,9 +2,9 @@
 <h3 align="center">A passionate frontend developer from Turkey</h3>
 
 
-- 🌱 I’m currently learning **ASP.NET**
+- 🌱 I’m currently learning **FLUTTER**
 
-- 💬 Ask me about **ASP.NET**
+- 💬 Ask me about **FLUTTER**
 
 - 📫 How to reach me **menderesucar10@gmail.com**
 
